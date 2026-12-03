@@ -1,0 +1,7 @@
+# Copy to terraform.tfvars (git-ignored). Contains no credentials.
+# Key = customer name (slug), org_name = child org display name.
+# All customers are created in the site/region of the parent org.
+customers = {
+  acme-corp = { org_name = "Acme Corp" }
+  globex    = { org_name = "Globex Inc" }
+}
